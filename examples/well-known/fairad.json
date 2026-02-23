@@ -1,0 +1,7 @@
+{
+  "mcp_endpoint": "https://shop.example.com/mcp",
+  "public_key": "dGVzdF9wdWJsaWNfa2V5X2Zvcl9mYWlyYWQ=",
+  "bidding_categories": ["electronics", "apparel", "home"],
+  "currency": "USD",
+  "min_bid": "100"
+}
