@@ -145,7 +145,7 @@ for other runtimes or languages to implement the same contracts.
 ### Why Ed25519 for commitments and PoI?
 
 Ed25519 is fast, deterministic, and widely supported (RFC 8032). The same
-style of signing is used in Fairfetch and many identity systems, which eases
+style of signing is used in many identity systems, which eases
 tooling and audits.
 
 ### Why Proof of Human (PoH)?

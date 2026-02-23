@@ -1,6 +1,6 @@
 # Merchant onboarding
 
-> This guide walks you through making your store **discoverable** and **bid-ready** for AI agents—minimal steps, clear outcomes. Same spirit as the [Fairfetch Publisher Guide](https://github.com/Fairfetch-co/fairfetch/blob/main/docs/PUBLISHER_GUIDE.md).
+> This guide walks you through making your store **discoverable** and **bid-ready** for AI agents—minimal steps, clear outcomes.
 
 ---
 
@@ -14,7 +14,7 @@
 
 ## The reverse handshake
 
-In Fairfetch, the *agent pays the publisher* for content. In FairAd, the **merchant pays the agent** for the **last mile** of the conversation: the moment a real human sees your sponsored recommendation inside the chat.
+The **merchant pays the agent** for the **last mile** of the conversation: the moment a real human sees your sponsored recommendation inside the chat.
 
 Flow in one sentence: you publish a manifest and an MCP server; agents discover you, request context and a bid; when they show your products to a user, they must prove a human was present and that the disclosure was shown—then they submit a Proof of Impression for you to settle.
 

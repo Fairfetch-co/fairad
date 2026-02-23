@@ -1,4 +1,4 @@
-# FairAd — dev commands (aligned with Fairfetch-style Makefile)
+# FairAd — dev commands
 .PHONY: setup-dev dev install test lint typecheck clean
 
 setup-dev:

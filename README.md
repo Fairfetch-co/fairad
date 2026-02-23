@@ -13,7 +13,7 @@
 
 <br />
 
-Merchants **pay AI agents** to prioritize and display their products during user conversations—with zero-config discovery, signed bidding, Proof of Human, and mandatory transparency. FairAd is the counterpart to [Fairfetch](https://github.com/Fairfetch-co/fairfetch): one protects content from AI; FairAd lets e-commerce transact on the last mile with proof, not promises.
+Merchants **pay AI agents** to prioritize and display their products during user conversations—with zero-config discovery, signed bidding, Proof of Human, and mandatory transparency. E-commerce transacts on the last mile of the conversation with proof, not promises.
 
 [Quick Start](#-quick-start) · [Merchant onboarding](docs/MERCHANT_ONBOARDING.md) · [Concepts](docs/CONCEPTS.md) · [Development](DEVELOPMENT.md)
 
@@ -267,7 +267,7 @@ See [docs/PROTOCOL_STANDARDS.md](docs/PROTOCOL_STANDARDS.md) for the full list. 
 
 <div align="center">
 
-**[Fairfetch](https://github.com/Fairfetch-co/fairfetch)** · **[Docs](docs/)** · **[Issues](https://github.com/Fairfetch-co/fairad/issues)** · **[Contributing](CONTRIBUTING.md)**
+**[Docs](docs/)** · **[Issues](https://github.com/Fairfetch-co/fairad/issues)** · **[Contributing](CONTRIBUTING.md)**
 
 <sub>Built so merchants and AI agents can transact on the last mile of the conversation—with proof, not promises.</sub>
 

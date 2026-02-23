@@ -1,8 +1,7 @@
 # Contributing to FairAd
 
 Thank you for your interest in contributing to FairAd. This document provides
-guidelines, instructions, and legal information for contributors. FairAd
-follows the same collaborative spirit as [Fairfetch](https://github.com/Fairfetch-co/fairfetch).
+guidelines, instructions, and legal information for contributors.
 
 ## Fork and Pull Request Model
 
